@@ -58,6 +58,13 @@ A set is a public Perturb-seq screen of one cell line. I hold out a list of knoc
   <figcaption>How the benchmark works. The model side never sees the measured cells of the held-out knockdowns. Each metric is put on the 0 to 1 scale of its line and the line score is the mean of the six.</figcaption>
 </figure>
 
+## How Ramanujan works
+
+<figure>
+  <img src="/assets/images/cellgemma-vs-ramanujan/fig20.png" alt="Diagram of how Ramanujan works: the control cells of the new cell line and past screens go in, the steps borrow, correct and calibrate run, and a forecast and cells come out" loading="lazy">
+  <figcaption>How Ramanujan works. It starts from what past screens measured for the same knockdown, a learned model adjusts this for the new cell line, and a cell generator makes the cells that get scored.</figcaption>
+</figure>
+
 ## How I ran CellGemma
 
 CellGemma's forecast for a knockdown is the mean of its sampled answers. I took the number of answers per knockdown from its report: 15 on HepG2, 27 on Jurkat and 24 on RPE1 (the median number of forecasts per knockdown behind its report's scores there, by my count of its public files). For H1, HEK293, HCT116 and KOLF I have no count from the report and used 16. Its forecasts went through both of my cell generators, each with and without the size correction I tuned for Ramanujan. These are its four settings and its row in the table is the best one.
