@@ -5,6 +5,7 @@ date: 2026-12-03
 categories: [AI, virtual-cell]
 tags: [virtual-cell-challenge, perturbation-modeling, benchmark]
 description: "I ran the public CellGemma checkpoint through the internal benchmark of my Virtual Cell Challenge 2026 entry."
+image: /assets/images/cellgemma-vs-ramanujan/share.png
 ---
 
 I ran the public CellGemma checkpoint through the internal benchmark I use for Ramanujan, my entry to the Virtual Cell Challenge 2026 (team 42, 16th of 807 teams in the final ranking). Both models forecast the same knockdowns of public Perturb-seq screens and the scoring tool of the challenge (cell-eval2 with its vcc2026 profile) scores the forecasts against the measured cells. The test data of every line is held out from Ramanujan's training. CellGemma trained on HepG2, Jurkat and RPE1.
