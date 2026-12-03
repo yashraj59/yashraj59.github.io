@@ -38,6 +38,8 @@ The score is the mean of six metrics, where 0 is the mean-response baseline of t
 
 Ramanujan has the higher score on H1, HepG2, Jurkat, HEK293, HCT116 and KOLF and CellGemma has the higher score on RPE1. On PDS (0.5 is chance), on the 7 lines where I have both values, Ramanujan is between 0.59 and 0.92 and CellGemma between 0.49 and 0.54, so Ramanujan is higher on all of them.
 
+The seven lines come from three single-cell chemistries: 10x Flex (H1), 10x 3′ (HepG2, Jurkat, RPE1 and KOLF) and 10x 5′ on fixed cells (HEK293 and HCT116). Ramanujan has the higher score on the Flex line, on both 5′ lines and on three of the four 3′ lines.
+
 <figure>
   <img src="/assets/images/cellgemma-vs-ramanujan/fig14.png" alt="Bar chart of the overall score per cell line for Ramanujan, CellGemma and CellGemma's mean shift, with the official leaderboard scores on top" loading="lazy">
   <figcaption>Overall score per line, with the two official leaderboard scores of Ramanujan at the top for reference. The orange bar is CellGemma at its best of four settings and the grey bar is its mean shift alone.</figcaption>
