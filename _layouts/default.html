@@ -22,6 +22,9 @@
           {%- if site.linkedin_username -%}
           <a class="nav-anchor" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
           {%- endif -%}
+          {%- if site.google_scholar_id -%}
+          <a class="nav-anchor" href="https://scholar.google.com/citations?user={{ site.google_scholar_id }}&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          {%- endif -%}
         </nav>
       </header>
 
@@ -40,6 +43,9 @@
           {%- endif -%}
           {%- if site.linkedin_username -%}
           <a class="nav-anchor" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
+          {%- endif -%}
+          {%- if site.google_scholar_id -%}
+          <a class="nav-anchor" href="https://scholar.google.com/citations?user={{ site.google_scholar_id }}&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
           {%- endif -%}
           {%- if site.twitter_username -%}
           <a class="nav-anchor" href="https://twitter.com/{{ site.twitter_username }}" target="_blank" rel="noopener">Twitter</a>
