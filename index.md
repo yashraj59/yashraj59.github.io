@@ -11,6 +11,26 @@ title: Home
   <p class="intro__lede">I am Yash Raj. I prefer quiet interfaces, practical experiments, and essays that can be read in one sitting. This site is where I document the work so it stays useful for others.</p>
 </section>
 
+<section class="stack" id="games">
+  <header class="stack__header">
+    <h2>Games</h2>
+  </header>
+  <ol class="issue-list">
+    <li class="issue-row">
+      <a href="{{ '/patna/' | relative_url }}">
+        <span class="issue-row__rail">
+          <span class="issue-no">Play</span>
+          <time datetime="2026-12-23">Dec 23, 2026</time>
+        </span>
+        <span class="issue-row__main">
+          <h3 class="issue-title">Patliputra: a Patna story</h3>
+          <p class="issue-dek">An open world game set in Patna. Walk, drive and follow the story in your browser, on a phone or a computer.</p>
+        </span>
+      </a>
+    </li>
+  </ol>
+</section>
+
 <section class="stack" id="recent">
   <header class="stack__header">
     <h2>Recent writing</h2>
