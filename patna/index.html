@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Patliputra: a Patna story</title><meta name="description" content="An open world game set in Patna. Walk, drive and follow the story in your browser, on a phone or a computer."><link rel="canonical" href="https://yraj.in/patna/"><meta property="og:type" content="website"><meta property="og:url" content="https://yraj.in/patna/"><meta property="og:title" content="Patliputra: a Patna story"><meta property="og:description" content="An open world game set in Patna. Walk, drive and follow the story in your browser, on a phone or a computer."><meta property="og:image" content="https://yraj.in/patna/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>
+/* The door of the web version. It looks like the first page of the game (index.html), with a form where the menu stands. */
+:root{
+  --tx:#f8f1e5;--dim:#dcc8a9;--gold:#f0b94d;--gold2:#ffdd9a;--ink:#17120d;
+  --hi:"Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI",Mangal,sans-serif;
+  --en:"Avenir Next","Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{background:#1b1510}
+body{min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto 1fr;padding:max(6vh,22px) max(5.5vw,22px,env(safe-area-inset-right)) max(5vh,20px,env(safe-area-inset-bottom)) max(5.5vw,22px,env(safe-area-inset-left));font-family:var(--en);color:var(--tx);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+#art{position:fixed;inset:-2%;z-index:-1;background:#c9a274 url("cover.jpg") 50% 50%/cover}
+#art:after{content:"";position:absolute;inset:0;background:linear-gradient(20deg,rgba(20,11,7,.96) 8%,rgba(20,11,7,.82) 34%,rgba(20,11,7,0) 64%)}
+h1{font:700 clamp(54px,9.6vw,146px)/1.14 var(--hi);color:#3a1410}
+#gk{font:600 clamp(19px,2.5vw,36px)/1.2 var(--en);color:#3a1410;margin-top:-.1em}
+form{align-self:end;justify-self:start;width:min(380px,100%);margin-top:26px;display:grid;gap:14px}
+[lang=hi]{font-family:var(--hi)}
+.f{display:grid;gap:5px;font:500 15px/1.3 var(--en);color:var(--dim)}
+.f b{font:600 17px/1.3 var(--hi);color:var(--tx);margin-right:7px}
+.b{position:relative}
+input:not([type=checkbox]){width:100%;height:50px;padding:0 14px;border:1.5px solid rgba(255,236,205,.42);border-radius:4px;background:rgba(20,11,7,.72);color:var(--tx);font:600 18px var(--en),var(--hi);caret-color:var(--gold);-webkit-appearance:none;appearance:none}
+#p{padding-right:74px}
+input:not([type=checkbox]):focus{outline:none;border-color:var(--gold)}
+input:-webkit-autofill{-webkit-text-fill-color:#f8f1e5;-webkit-box-shadow:0 0 0 60px #1d120b inset;caret-color:var(--gold)}
+button{font:600 17px/1.2 var(--en);color:inherit;background:none;border:0;cursor:pointer}
+#eye{position:absolute;right:3px;top:3px;width:68px;height:44px;font-size:15px;color:var(--dim)}
+#eye:hover{color:var(--tx)}
+.c{display:flex;align-items:center;gap:10px;min-height:32px;font:500 15px/1.3 var(--en);color:var(--dim);cursor:pointer}
+.c input{width:20px;height:20px;accent-color:var(--gold);margin:0}
+#go{min-height:52px;padding:8px 24px;border-radius:4px;background:var(--gold);color:var(--ink);display:flex;align-items:baseline;justify-content:center;gap:10px}
+#go b{font:700 21px/1.5 var(--hi)}
+#go:hover{background:var(--gold2)}
+#go:disabled{opacity:.55;cursor:default}
+button:focus-visible,input[type=checkbox]:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#m{min-height:46px;font:500 15px/1.4 var(--en);color:var(--dim)}
+#m b{display:block;font:600 16.5px/1.4 var(--hi);color:var(--tx)}
+#m.bad,#m.bad b{color:#ffb3a4}
+/* somebody this device knows: the game opens by itself, only a slow connection gets to see a word */
+body.known form>:not(#m){visibility:hidden}
+body.known #m{opacity:0;animation:late .3s 1.5s forwards}
+@keyframes late{to{opacity:1}}
+@media(max-height:520px){
+  h1{font-size:50px}#gk{font-size:18px}
+  form{width:min(560px,100%);grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:10px}
+  .f{gap:3px}.f b{font-size:15px}input:not([type=checkbox]){height:44px}#eye{height:38px}
+  .c{min-height:44px}#go{min-height:44px;padding:4px 18px}
+  #m{grid-column:1/3;min-height:22px}#m b{display:inline;margin-right:8px}
+}
+@media(max-width:900px){#art{background-position:72% 50%}}
+@media(max-aspect-ratio:1){#art:after{background:linear-gradient(0deg,rgba(20,11,7,.96) 20%,rgba(20,11,7,.8) 46%,rgba(20,11,7,0) 72%)}form{width:100%;max-width:440px}}
+@media(min-width:2200px) and (min-height:1150px){form{zoom:1.28}}
+</style></head><body class="known">
+<div id="art"></div>
+<header><h1 lang="hi">पाटलिपुत्र</h1><div id="gk">Patliputra</div></header>
+<form id="f" method="post" novalidate>
+<label class="f"><span><b lang="hi">आईडी</b>ID</span><input id="i" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next"></label>
+<div class="f"><label for="p"><b lang="hi">पासवर्ड</b>Password</label><div class="b"><input id="p" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go"><button type="button" id="eye" aria-pressed="false" aria-controls="p">Show</button></div></div>
+<label class="c"><input id="r" type="checkbox" checked>Stay signed in on this device</label>
+<button id="go"><b lang="hi">अंदर आओ</b>Enter</button>
+<p id="m" role="status"><b id="mHi" lang="hi">खोल रहे हैं…</b><span id="mEn">Opening…</span></p>
+</form>
+<noscript><style>body.known form>*{visibility:hidden!important}</style><p>This page needs JavaScript.</p></noscript>
+<script>(()=>{var U=e=>{let t=crypto.subtle.importKey("raw",e,"AES-GCM",!1,["decrypt"]);return async a=>{let n=new Uint8Array(a),o=[],i=new Uint8Array(12);i.set(n.subarray(0,8));for(let s=8,c=0;s<n.length;s+=262160,c++){let y=Math.min(s+262144+16,n.length);new DataView(i.buffer).setUint32(8,y===n.length?c+2147483648:c),o.push(new Uint8Array(await crypto.subtle.decrypt({name:"AES-GCM",iv:i},await t,n.subarray(s,y))))}if(o.length===1)return o[0];let d=new Uint8Array(o.reduce((s,c)=>s+c.length,0));return o.reduce((s,c)=>(d.set(c,s),s+c.length),0),d}},A=e=>btoa(String.fromCharCode(...e)),m=e=>Uint8Array.from(atob(e),t=>t.charCodeAt(0)),u=e=>e.normalize("NFKC").toLowerCase().replace(/[\s\p{Cf}\p{Pd}\u2212]+/gu,""),_=async(e,t,a,n,o)=>{let i=e.subtle,d=new TextEncoder,s=await i.importKey("raw",d.encode(u(t)+`
+`+u(a)),"PBKDF2",!1,["deriveBits"]),c=new Uint8Array(await i.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:n,iterations:o},s,256)),y=async G=>new Uint8Array(await i.digest("SHA-256",new Uint8Array([...d.encode(G),...c])));return{t:A((await y("patliputra list")).subarray(0,12)),k:await y("patliputra key")}};var I=async(e,t,a)=>{let n=m(a),o=await e.subtle.importKey("raw",t,"AES-GCM",!1,["decrypt"]);return new Uint8Array(await e.subtle.decrypt({name:"AES-GCM",iv:n.subarray(0,12)},o,n.subarray(12)))};var r=e=>document.getElementById(e),E="patna-door",M="patna-door-new",C=async(e,t)=>{let a=await fetch(e,t);if(!a.ok)throw Object.assign(Error("download "+a.status),{gone:a.status===404});return a},O=e=>"people.json".replace(/[a-z]/g,(t,a)=>e>>(a>6?a-1:a)&1?"%"+t.charCodeAt(0).toString(16):t),g=()=>C(O(Math.floor(Date.now()/2e4)%1024),{cache:"no-store"}).catch(()=>C("people.json",{cache:"no-store"})).then(e=>e.json()),N=()=>C("page-499f5fb7.bin").then(e=>e.arrayBuffer()),p=g(),k=N(),P=!1,D=matchMedia("(pointer:coarse)").matches;p.catch(()=>{});k.catch(()=>{});var h=(e,t)=>{try{return t===void 0?e().getItem(E):t===null?e().removeItem(E):e().setItem(E,t)}catch{return null}},S=()=>localStorage,x=()=>sessionStorage,v=()=>{h(S,null),h(x,null)},V=(e,t)=>{let a=new DOMParser().parseFromString(e,"text/html");globalThis.__door={key:t,renew:K,out:()=>{v(),location.reload()}},document.activeElement&&document.activeElement.blur(),document.head.replaceChildren(...a.head.childNodes),document.body.replaceWith(a.body),scrollTo(0,0);for(let n of document.querySelectorAll("script")){let o=document.createElement("script");o.textContent=n.textContent,n.replaceWith(o)}},T=async(e,t)=>{let a=await p.catch(()=>p=g());a.list[e.t]||(a=await(p=g()));let n=a.list[e.t],o=n&&await I(crypto,e.k,n).catch(()=>null);if(!o)return!1;t!==void 0&&(v(),h(t?S:x,JSON.stringify({t:e.t,k:A(e.k)})));let i=await k.catch(()=>k=N()),d=new TextDecoder().decode(await U(o)(i).catch(s=>Promise.reject(Object.assign(s,{gone:!0}))));return V(d,o),!0},l=(e,t,a)=>{r("mHi").textContent=e,r("mEn").textContent=t,r("m").className=a?"bad":""},w=e=>{P=e,r("go").disabled=e},K=async e=>{if(!e.gone)return!1;try{if(sessionStorage.getItem(M)==="499f5fb7")return!1;sessionStorage.setItem(M,"499f5fb7"),await fetch(location.href,{cache:"reload"})}catch{return!1}return location.reload(),!0},j=async e=>{console.error(e),!await K(e)&&(e.gone?l("\u0928\u092F\u093E \u0938\u0902\u0938\u094D\u0915\u0930\u0923 \u0906 \u0930\u0939\u093E \u0939\u0948","A new version is on its way. Reload the page in a few minutes.",1):l("\u0907\u0902\u091F\u0930\u0928\u0947\u091F \u0928\u0939\u0940\u0902 \u091A\u0932 \u0930\u0939\u093E","No connection. Check the internet and try again.",1))};r("f").onsubmit=async e=>{if(e.preventDefault(),P)return;D&&document.activeElement&&document.activeElement.blur();let t=r("i").value,a=r("p").value;if(f&&!u(t)&&!u(a)){w(!0),l("\u0926\u0947\u0916 \u0930\u0939\u0947 \u0939\u0948\u0902\u2026","Checking\u2026"),await B()||w(!1);return}if(!u(t)||!u(a))return l("\u0906\u0908\u0921\u0940 \u0914\u0930 \u092A\u093E\u0938\u0935\u0930\u094D\u0921 \u0932\u093F\u0916\u094B","Write your ID and your password.",1),r(u(t)?"p":"i").focus();w(!0),l("\u0926\u0947\u0916 \u0930\u0939\u0947 \u0939\u0948\u0902\u2026","Checking\u2026");try{let n=await p.catch(()=>p=g());if(await T(await _(crypto,t,a,m(n.salt),n.n),r("r").checked))return;l("\u0906\u0908\u0921\u0940 \u092F\u093E \u092A\u093E\u0938\u0935\u0930\u094D\u0921 \u0917\u093C\u0932\u0924 \u0939\u0948","The ID or the password is wrong. A new login can need a few minutes.",1),D||r("p").select()}catch(n){await j(n)}w(!1)};r("eye").onclick=()=>{let e=r("p").type==="password";r("p").type=e?"text":"password",r("eye").textContent=e?"Hide":"Show",r("eye").setAttribute("aria-pressed",e),r("p").focus()};var b=()=>{document.body.className="",w(!1),l("\u0932\u0949\u0917\u093F\u0928 \u0928\u0939\u0940\u0902 \u0939\u0948?","No login? Ask the person who told you about this game."),matchMedia("(hover:hover)").matches&&r("i").focus({preventScroll:!0})},f=null,B=async()=>{try{if(await T(f))return!0;v(),f=null,b(),l("\u092F\u0939 \u0932\u0949\u0917\u093F\u0928 \u0905\u092C \u0928\u0939\u0940\u0902 \u091A\u0932\u0924\u093E","This login does not work any more. Ask for a new one.",1)}catch(e){b(),await j(e)}return!1};(async()=>{if(!globalThis.crypto||!crypto.subtle)return b(),w(!0),l("\u092F\u0939 \u092C\u094D\u0930\u093E\u0909\u091C\u093C\u0930 \u092A\u0941\u0930\u093E\u0928\u093E \u0939\u0948","This browser cannot open the game. Use a newer Safari, Chrome or Edge.",1);try{let e=JSON.parse(h(S)||h(x));f={t:e.t,k:m(e.k)}}catch{}f?await B():b()})();})();
+</script></body></html>
